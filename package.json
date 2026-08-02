@@ -1,0 +1,20 @@
+{
+  "name": "kingdom-game",
+  "version": "1.0.0",
+  "description": "A Next.js kingdom game.",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --dir apps/client dev",
+    "build": "pnpm --dir apps/client build",
+    "start": "pnpm --dir apps/client start",
+    "lint": "pnpm --dir apps/client lint",
+    "typecheck": "pnpm --dir apps/client exec tsc --noEmit"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.17.0",
+      "onFail": "download"
+    }
+  }
+}
